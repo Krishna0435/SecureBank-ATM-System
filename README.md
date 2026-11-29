@@ -251,13 +251,7 @@ SecureBank-ATM-System/
 
 ## 👨‍💻 Author
 
-**Krishna**
+**D.MURALIKRISHNA**
 
 Embedded Systems | ARM7 | LPC2148 | Embedded C | Linux System Programming
 
----
-
-<p align="center">
-  <b>SecureBank Terminal</b><br>
-  Embedded Hardware Meets Linux Banking Software
-</p>
